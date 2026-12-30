@@ -1,0 +1,97 @@
+
+# =====================================
+# Environment variables and secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checking and linting
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# =====================================
+# FastAPI / application logs
+# =====================================
+*.log
+logs/
+
+# =====================================
+# Next.js / Node.js
+# =====================================
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+
+# Environment-specific frontend files
+.vercel/
+
+# =====================================
+# IDE and editor
+# =====================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# =====================================
+# Operating system
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================
+# Database and temporary files
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+*.bak
+
+# =====================================
+# Temporary files
+# =====================================
+tmp/
+temp/
+*.tmp
